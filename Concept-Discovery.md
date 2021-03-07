@@ -1,5 +1,16 @@
 This page outlines general concepts and use cases for the "System for the Integrity and Traceability of Documents" (SITD), pronounced as "sighted" or "cited."
 
+# Goals
+
+SITD is intended to help with the following common professional responsibilities:
+* Maintaining regulatory compliance.
+* Meeting documentation retention requirements.
+* Documented checking and reviewing.
+* Maintaining workflows for authentication of documents.
+* Providing organized and searchable historical project data.
+
+# Concepts
+
 ![High-level Structure](https://github.com/awm/sitd/blob/main/documentation/diagrams/high-level-structure.drawio.svg)
 
 * Clients provide one or more input sources.
@@ -23,3 +34,5 @@ This page outlines general concepts and use cases for the "System for the Integr
 * Once a document has passed all local checks, it is sent to the server along with the generated metadata.
 * Server records metadata in the database and stores document in the document store.
 * Documents may be entered with only metadata (no document body) to record the location and status of physical documents.
+* Rule templates may be created for different professions or areas of practice.
+* Clients may cache entries locally if the server is not immediately available.
