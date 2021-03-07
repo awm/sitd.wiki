@@ -9,7 +9,20 @@ SITD is intended to help with the following common professional responsibilities
 * Maintaining workflows for authentication of documents.
 * Providing organized and searchable historical project data.
 
-# Concepts
+# Use Cases
+
+This list is not exhaustive.
+
+* As an engineer:
+  * When starting a new project, I want to indicate that documents of a certain type in a certain directory are associated with that project.
+  * I want to tag certain documents to indicate that they have been authenticated.
+  * When I create or update a project wiki page, I want a copy of that document to be archived.
+* When following a software development process:
+  * I want tickets that I open or update to be recorded.
+  * When I provide feedback on a code review, I want the details to be recorded.
+* When reviewing records I want to be able to search by certain criteria, such as date ranges or specific project.
+
+# Design Concepts
 
 ![High-level Structure](https://github.com/awm/sitd/blob/main/documentation/diagrams/high-level-structure.drawio.svg)
 
