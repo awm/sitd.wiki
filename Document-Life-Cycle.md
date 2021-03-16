@@ -14,7 +14,7 @@ _An outline of the life cycle of a document and its revisions._
 7. Later, a client requests a revision of the document.
     1. The server retrieves the document and revision information from the database.
     2. The server retrieves the document body from the document store, if applicable.
-    3. The server returns the resulting data to the client as a Document Record (DR).
+    3. The server returns the resulting data to the client as a Requested Document Response (RDR).
 8. Later, a client requests that the document be deleted, or the document expires.  The deletion is only allowed to proceed if the configured rules allow it.
     1. The server deletes the stored document revisions from the document repository.
     2. The server deletes the document and revision records from the database.
