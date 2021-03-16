@@ -18,3 +18,5 @@ _An outline of the life cycle of a document and its revisions._
 8. Later, a client requests that the document be deleted, or the document expires.  The deletion is only allowed to proceed if the configured rules allow it.
     1. The server deletes the stored document revisions from the document repository.
     2. The server deletes the document and revision records from the database.
+
+![Document Lifecycle](https://github.com/awm/sitd/blob/main/documentation/diagrams/document-life-cycle.drawio.svg)
