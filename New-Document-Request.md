@@ -32,5 +32,5 @@ The request data is formatted as JSON, and the document body, if any, is appende
         }
     }
 }
-/* Encrypted document body follows as binary. */
+/* A NUL byte and then the binary encrypted document body follow. */
 ```
