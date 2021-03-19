@@ -10,7 +10,6 @@ The request data is formatted as JSON, and the document body, if any, is appende
         "uuid": "4be1577b-ff82-4bd1-9a38-ab99ff7eb7d8",
         "expiry": "2031-03-17T19:28:53Z",
         "description": "A sample document",
-        "signature": "Tm90IGEgcmVhbCBzaWduYXR1cmUuLi4=",
         "tags": [
             "project:sitd",
             "example"
@@ -23,9 +22,10 @@ The request data is formatted as JSON, and the document body, if any, is appende
             "filename": "example.pdf",
             "location": null,
             "attached": true,
+            "compressed": false,
             "size": 191973,
             "key": "VGhpcyBpcyBub3QgYSByZWFsIGtleS4=",
-            "signature": "QW5vdGhlciBmYWtlIHNpZ25hdHVyZQ==",
+            "signature": "Tm90IGEgcmVhbCBzaWduYXR1cmUuLi4=",
             "tags": [
                 "draft"
             ]
