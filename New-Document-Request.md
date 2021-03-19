@@ -1,10 +1,10 @@
 A New Document Request (NDR) contains the information necessary to add a new document record to the database, along with its first revision record.  If the document has an electronic form it may also be included in the request so that it can be added to the document file store.
 
-The request data is formatted as JSON, and the document body, if any, is appended to the JSON document.
+The request data is formatted as JSON, and the document body, if any, is appended to the JSON document.  If a document is appended, then a NUL character is placed between the JSON and the start of the document body to help prevent poorly behaved JSON parsers from running into the document body.  The start of the document body can be obtained by subtracting the `.nrr.size` value from the full size of the NDR.
 
 ```jsonc
 {
-    "type": "NDR",
+    "type": "ndr",
     "properties": {
         "name": "Sample Document",
         "uuid": "4be1577b-ff82-4bd1-9a38-ab99ff7eb7d8",
