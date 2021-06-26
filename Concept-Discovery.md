@@ -34,6 +34,7 @@ This list is not exhaustive.
   * Cloud storage location
   * Scanner
   * Email application
+  * Chat application (Slack, MS Teams, Google Chat, etc.)
 * When a client detects a new document from an input source:
   * Rules are evaluated to determine if the document should be collected and if additional actions should be applied.
   * Collected documents have an associated metadata record generated.
