@@ -35,6 +35,8 @@ This list is not exhaustive.
   * Scanner
   * Email application
   * Chat application (Slack, MS Teams, Google Chat, etc.)
+  * Ticketing system (Jira, Trac, GitHub, GitLab, etc.)
+  * Wiki pages (Confluence, Trac, GitHub, GitLab, etc.)
 * When a client detects a new document from an input source:
   * Rules are evaluated to determine if the document should be collected and if additional actions should be applied.
   * Collected documents have an associated metadata record generated.
